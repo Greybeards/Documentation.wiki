@@ -1,2 +1,2 @@
 - [[Installation|installation]]
-- [[Basic GM Commands|
+- [[GM Commands|gm-commands]]
