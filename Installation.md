@@ -3,6 +3,8 @@
 Grab the Elysium client from this Google Drive link:  
 https://drive.google.com/file/d/1TDoNNUXCtsgIUhLw96biPCqjv3AcLYkg/view
 
+Unzip to any location.
+
 ### Edit realmlist.wtf
 
 Edit the top level file `realmlist.wtf` and change the realmlist line to this:
