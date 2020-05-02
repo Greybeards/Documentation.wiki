@@ -19,6 +19,8 @@ Launch WoW through `WoW.exe` not `Launcher.exe`
 
 Login with your provided credentials. **Contact @neqo for an account**.
 
+Get started with some basic GM commands here: [[GM Commands|gm-commands]]
+
 ### Known Issues
 
 Do not click the "windowed mode" option under video settings, it will hard lock your game until you delete `WTF/Config.wtf`. If you wish to play in maximized windowed mode follow these steps:  
