@@ -15,11 +15,9 @@ Patchlist doesn't matter.
 
 ### Launch WoW
 
-Launch WoW through `WoW.exe` not `Launcher.exe`
+Launch WoW through `WoW.exe` not `Launcher.exe`. Login with your provided credentials. **Contact @neqo for an account**.
 
-Login with your provided credentials. **Contact @neqo for an account**.
-
-Get started with some basic GM commands here: [[GM Commands|gm-commands]]
+Get started with some basic GM commands here: [[GM Commands|gm-commands]].
 
 ### Known Issues
 
