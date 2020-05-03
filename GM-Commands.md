@@ -10,5 +10,6 @@ All accounts will have GM status. This is so that we can easily practice what we
 |`.additem <itemid>`|Adds an item to your inventory|
 |`.tele <location>`|Teleports you to location. Ex: `.tele stormwind`|
 |`.die`| Kills target. If there is no target you will be killed|
-|`.revive`|Resurrects target|
+|`.revive`|Resurrects target player|
+|`.respawn`|Respawns target mob|
 |`.ins un all`| Reset all instance & raid IDs|
