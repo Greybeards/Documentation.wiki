@@ -6,7 +6,7 @@ All accounts will have GM status. This is so that we can easily practice what we
 |----|----|
 |`.gm on/off`|Toggles GM Mode|
 |`.character level 60`|Levels your character up to 60|
-|`.learn all_myclass`|Learns class abilities. ***Do not do `.learn all` it will crash your game!***|
+|`.learn all_myclass`|Learns class abilities. ***Do not do `.learn all` or `.learn all_crafts` it will crash your game!***|
 |`.additem <itemid>`|Adds an item to your inventory|
 |`.tele <location>`|Teleports you to location. Ex: `.tele stormwind`|
 |`.die`| Kills target. If there is no target you will be killed|
