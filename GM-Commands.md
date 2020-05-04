@@ -13,3 +13,5 @@ All accounts will have GM status. This is so that we can easily practice what we
 |`.revive`|Resurrects target player|
 |`.respawn`|Respawns target mob|
 |`.ins un all`| Reset all instance & raid IDs|
+
+All item ids https://gist.github.com/tristanwagner/0e59d1ce4ec1e7aafbbc731bcea865f5#file-items-csv.
