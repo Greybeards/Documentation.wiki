@@ -1,9 +1,13 @@
 ### Download WoW Client 1.12.x
 
-Grab the Elysium client from this Google Drive link:  
-https://drive.google.com/file/d/1TDoNNUXCtsgIUhLw96biPCqjv3AcLYkg/view
+- Grab the client from this Google Drive link:  
+https://drive.google.com/open?id=1l9ObBd9eZT4qcnPBalVRrQwhbUtF8qfB
+- Unzip to any location.
+- Done.
 
-Unzip to any location.
+
+
+## Outdated
 
 ### Edit realmlist.wtf
 
@@ -32,3 +36,5 @@ Do not click the "windowed mode" option under video settings, it will hard lock 
 You can now change the setting to the maximized windowed mode.
 
 
+
+***
